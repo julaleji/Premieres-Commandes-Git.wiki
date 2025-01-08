@@ -13,16 +13,12 @@
 > * ```git commit -m "(committed message)```
 > * ```git push -u origin <main>  ```
 
+> * ```git add (file names)```
+> * ```git commit -m "(committed message)```
 > * ```git clone https://tokenhere@github.com/user_name/repo_name.git```
-> * ```(git remote add origin main (url) >No)```
 > * ```git push -u origin main ```
 
-> * ``Installer GitHub CLI :``
 > * ```sudo apt install gh```
-
-> * ```_Tuto gh auth_```
-> * ```_Solution si gh auth login n'est pas reconnu _```
-
 > * ```_type -p curl >/dev/null || sudo apt install curl -y_```
 > * ```_curl -fsSL https://cli.github.com/packages/githubcli-archive-keyring.gpg | sudo dd of=/usr/share/keyrings/githubcli-archive-keyring.gpg_```
 > * ```_sudo chmod go+r /usr/share/keyrings/githubcli-archive-keyring.gpg_```
