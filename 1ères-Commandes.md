@@ -37,39 +37,39 @@
 > * ```cat <fichier>```
 
 
-> *     ``gh repo clone <user>/<repo> ``
-> *     ``gh repo create``
-> *     ``gh repo view``
-> *     ``gh repo fork ``
-> *     ``gh repo list ``
+> *     gh repo clone <user>/<repo> 
+> *     gh repo create
+> *    `gh repo view
+> *     gh repo fork 
+> *     gh repo list 
 
-> *     ``gh pr create``
-> *     ``gh pr view ``
-> *     ``gh pr list``
-> *     ``gh pr checkout <number> ``
-> *     ``gh pr merge .``
+> *     gh pr create
+> *     gh pr view 
+> *     gh pr list
+> *     gh pr checkout <number>
+> *     gh pr merge
 
-> *     ``gh issue create ``
-> *     ``gh issue view <number> ``
-> *     ``gh issue list``
-> *     ``gh issue close <number>``
+> *     gh issue create 
+> *     gh issue view <number> 
+> *     gh issue list
+> *     gh issue close <number>
 
-> *     ``gh workflow list ``
-> *     ``gh run list``
-> *     ``gh run view <id> ``
-> *     ``gh run rerun <id> ``
+> *     gh workflow list 
+> *     gh run list
+> *     gh run view <id> 
+> *     gh run rerun <id> 
 
-> *     ``gh auth login ``
-> *     ``gh auth logout ``
-> *     ``gh uth status ``
+> *     gh auth login 
+> *     gh auth logout 
+> *    `gh uth status 
 
-> *     ``gh gist create``
-> *     ``gh gist list ``
-> *     ``gh alias` set <alias> '<command>' `
-> *     `gh help`
+> *     gh gist create``
+> *     gh gist list ``
+> *     gh alias` set <alias> '<command>' 
+> *     gh help`
 
-> *     `gh pr list --state merged : Liste les PR fusionnées.`
-> *     `gh issue list --label bug : Liste les issues avec le label "bug".`
+> *     gh pr list --state merged : Liste les PR fusionnées.`
+> *     gh issue list --label bug : Liste les issues avec le label "bug".
 
 
 
