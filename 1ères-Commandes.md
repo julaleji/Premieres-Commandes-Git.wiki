@@ -34,7 +34,7 @@
 > * ```ls -R```
 > * ```cd <répertoire>```
 > * ```cat <fichier>```
-
+ssh-keygen -t ed25519 -C "jdo@testCleSsh@exo.com
 
 > *     gh repo clone <user>/<repo> 
 > *     gh repo create
