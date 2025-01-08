@@ -39,6 +39,7 @@ ssh-keygen -t ed25519 -C "jdo@testCleSsh@exo.com
 <empty>=enter
 /home/mha/.ssh/id_ed25519.pub
 
+
 git show --name-only <commit-hash>
 git ls-files
 git status --untracked
@@ -55,13 +56,13 @@ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
 ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
 eval "$(ssh-agent -s)"
 ssh-add ~/.ssh/id_ed25519
-cat ~/.ssh/id_ed25519.pub
-
+nano /home/mha/.ssh/id_ed25519.pub
 ssh -T git@github.com
 
 git remote set-url origin git@github.com:<username>/<repository>.git
 git remote -v
 
+sudo apt install wl-clipboard
 
 
 
