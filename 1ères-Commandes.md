@@ -34,10 +34,13 @@ gh repo delete julaleji/1-res-Commandes-Git --yes
 ls -R
 cd <répertoire>
 cat <fichier>
+git branch
 
 ssh-keygen -t ed25519 -C "jdo@testCleSsh@exo.com
 <empty>=enter
 /home/mha/.ssh/id_ed25519.pub
+
+git clone git@github.com:OpenClassrooms-Student-Center/7162856-G-rez-Git-et-GitHub.git
 
 
 git show --name-only <commit-hash>
