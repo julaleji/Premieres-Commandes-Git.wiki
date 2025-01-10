@@ -1,22 +1,19 @@
 > Welcome to the 1ères Commandes-Git wiki
 
-git config --global user.name "Your Name"```
-git config --global user.email "youremail@domain.com"```
-git config --global core.editor notepad++
+git config --global user.name "Your Name"
+git config --global user.email "youremail@domain.com"
+git config --global core.editor vim
 git config 
 global merge.tool vimdiff
 
-cd <répertoires>``
-git init``
-git clone (url)``
-git add (file names)```
-git commit -m "(committed message)```
-git push -u origin <main>  ```
-
-git add (file names)```
-git commit -m "(committed message)```
-git clone https://tokenhere@github.com/user_name/repo_name.git```
-git push -u origin main ```
+cd <répertoires>
+git init
+git clone (url)
+git add (file names)
+git commit -m "(committed message)
+git push -u origin <main> 
+error : git pull origin main --rebase
+git push -u origin <main> 
 
 sudo apt install gh```
 _type -p curl >/dev/null || sudo apt install curl -y__
