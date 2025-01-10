@@ -20,6 +20,16 @@ git pull origin main --rebase
 git push -u origin <main> 
 
 
+Branche : 
+git branch
+git add .
+git commit -m "xx"
+git push -u branchename
+
+git branch -d brancheTest (supprimer une branche)
+git branch -D brancheTes (supprimer une branche déjà modifié)
+
+
 git clone git@github.com:OpenClassrooms-Student-Center/7162856-G-rez-Git-et-GitHub.git
 
 Corriger les erreurs
@@ -35,6 +45,14 @@ git log
 git reset --hard HEAD^
 git branch branch1
 git checkout branch1
+
+
+git --amend : permet de modifier le dernier commit.
+
+git add FichierOublie.txt
+git commit --amend --no-edit
+
+Corrigez vos erreurs sur votre dépôt distant
 
 git reset --hard ca83a6df
 
