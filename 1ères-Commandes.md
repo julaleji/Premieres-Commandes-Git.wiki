@@ -22,6 +22,38 @@ git push -u origin <main>
 
 git clone git@github.com:OpenClassrooms-Student-Center/7162856-G-rez-Git-et-GitHub.git
 
+Corriger les erreurs
+
+Faire une remise 
+//fichier que l'on souhaite stocker pour l'enregistrer dans un autre endroit
+
+git status 
+git stash 
+git stash list
+git stash apply stash@{0}
+git log 
+git reset --hard HEAD^
+git branch branch1
+git checkout branch1
+
+git reset --hard ca83a6df
+
+    git revert HEAD^ permet d'annuler un commit en créant un nouveau commit.
+
+    git reset est une commande puissante. Elle peut être appliquée de 3 façons différentes (--soft; --mixed; --hard).
+
+    La commande git merge produit un conflit si une même ligne a été modifiée plusieurs fois. Dans ce cas, il faut indiquer à Git quelle ligne conserver.
+
+    git reset permet de revenir à l'état précédent sans créer un nouveau commit.
+
+    git revert permet de revenir à l'état précédent en créant un nouveau commit.
+
+git reflog : énumérer les actions anciennes
+git checkout <nom de l'identifiant>
+
+git blame file.txt
+
+git cherrypick
 
 git show --name-only <commit-hash>
 git ls-files
@@ -32,6 +64,19 @@ git show --name-only <commit-hash>
 gh repo clone <user>/<repo>
 cd <repo>
 ls -R
+
+Message commit erroné 
+git commit --amend -m "Votre nouveau message de commit"
+
+Sur branch2, dans le fichier “monfichier”, ligne 10, nous avons “titre !”.
+Oubli d'un fichier dans un commit
+git add fichier
+git commit --amend --no-edit
+
+Annuler un commit sur la branch public
+git revert HEAD^
+git revert  pour annuler des changements apportés à une branche publique, 
+git reset  pour faire de même, mais sur une branche privée. 
 
 
 
