@@ -8,11 +8,15 @@ global merge.tool vimdiff
 
 cd <répertoires>
 git init
-git clone (url)
+git remote add origin https://github.com/julaleji/bacasable.git
 git add (file names)
 git commit -m "(committed message)
 git push -u origin <main> 
-error : git pull origin main --rebase
+
+error :
+git remote set-url origin https://github.com/julaleji/bacasable.git
+git pull origin main --rebase
+
 git push -u origin <main> 
 
 
@@ -29,14 +33,8 @@ gh repo clone <user>/<repo>
 cd <repo>
 ls -R
 
-ls -al ~/.ssh
-ssh-keygen -t ed25519 -C "your_email@example.com"
-ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
-ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
-eval "$(ssh-agent -s)"
-ssh-add ~/.ssh/id_ed25519
-nano /home/mha/.ssh/id_ed25519.pub
-ssh -T git@github.com
+
+
 
 git remote set-url origin git@github.com:<username>/<repository>.git
 git remote -v
