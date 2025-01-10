@@ -39,7 +39,7 @@ ls -R
 git remote set-url origin git@github.com:<username>/<repository>.git
 git remote -v
 
-sudo apt install wl-clipboard
+
 
 
 
