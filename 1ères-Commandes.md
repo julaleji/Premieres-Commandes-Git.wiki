@@ -29,6 +29,10 @@ git push -u branchename
 git branch -d brancheTest (supprimer une branche)
 git branch -D brancheTes (supprimer une branche déjà modifié)
 
+Issue et pull request
+git checkout --theirs README.md.
+git checkout --ours README.md.
+
 
 git clone git@github.com:OpenClassrooms-Student-Center/7162856-G-rez-Git-et-GitHub.git
 
@@ -48,6 +52,7 @@ git checkout branch1
 
 
 git --amend : permet de modifier le dernier commit.
+
 
 git add FichierOublie.txt
 git commit --amend --no-edit
@@ -97,11 +102,13 @@ git revert  pour annuler des changements apportés à une branche publique,
 git reset  pour faire de même, mais sur une branche privée. 
 
 
+    git stash permet de mettre de côté le développement en cours ;
 
+    git stash pop permet de récupérer ce qui a été stashé ;
 
-git remote set-url origin git@github.com:<username>/<repository>.git
-git remote -v
+    git bisect (et ses options start, good, bad, reset) sert à identifier un commit problématique en parcourant l’historique ;
 
+    git revert permet de créer un nouveau commit qui contient l’inverse du commit concerné, ce qui revient à annuler l’effet de ce dernier.
 
 
 
